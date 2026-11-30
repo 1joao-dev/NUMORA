@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="92" viewBox="0 0 340 92" fill="none">
+  <defs>
+    <linearGradient id="numora" x1="15" y1="14" x2="112" y2="88" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#numora)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 31C25 22.7 31.7 16 40 16H83C91.3 16 98 22.7 98 31V56C98 64.3 91.3 71 83 71H56L29 88V71C26.6 67.1 25 62 25 56V31Z"/>
+    <path d="M45 55V34L77 56V34"/>
+    <path d="M89 8C99 12 106 20 109 30" stroke-width="6"/>
+    <path d="M96 1C110 7 120 18 124 32" stroke-width="6"/>
+  </g>
+  <circle cx="42" cy="61" r="3.5" fill="#14B8A6"/>
+  <circle cx="53" cy="61" r="3.5" fill="#14B8A6"/>
+  <circle cx="64" cy="61" r="3.5" fill="#14B8A6"/>
+  <text x="145" y="61" fill="#F8FAFC" font-family="Montserrat, Inter, Arial, sans-serif" font-size="43" font-weight="750" letter-spacing="5">NUMORA</text>
+</svg>

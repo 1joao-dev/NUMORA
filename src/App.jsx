@@ -473,7 +473,19 @@ export default function App() {
             <div className="api-feature"><Activity size={16} /><span>Logs e métricas</span><Pill tone="neutral">Planejado</Pill></div>
           </aside>
         </div>
-        <section className="panel docs-panel"><div className="panel-heading panel-heading-row"><div><span className="eyebrow">DOCUMENTAÇÃO</span><h3>Exemplo de integração futura</h3><p>Estrutura ilustrativa — endpoint ainda não está ativo.</p></div><Button variant="outline" size="small" onClick={() => copyText("curl -X POST https://api.numora.com/v1/messages \\\\\n  -H 'Authorization: Bearer SUA_CHAVE' \\\\\n  -H 'Content-Type: application/json' \\\\\n  -d '{\\"to\\": \\"+5511999999999\\", \\"message\\": \\"Olá!\\"}'", "Exemplo copiado")}><Copy size={14} /> Copiar exemplo</Button></div><pre className="code-block"><span className="code-muted"># Exemplo ilustrativo. A API ainda não está publicada.</span>{"\n"}<span className="code-purple">curl</span> -X POST https://api.numora.com/v1/messages \{"\n"}  -H <span className="code-green">"Authorization: Bearer SUA_CHAVE"</span> \{"\n"}  -H <span className="code-green">"Content-Type: application/json"</span> \{"\n"}  -d <span className="code-yellow">'{"{"}"to": "+5511999999999", "message": "Olá!"{"}"}'</span></pre></section>
+        <section className="panel docs-panel">
+          <div className="panel-heading panel-heading-row">
+            <div>
+              <span className="eyebrow">DOCUMENTAÇÃO</span>
+              <h3>Exemplo de integração futura</h3>
+              <p>Estrutura ilustrativa — endpoint ainda não está ativo.</p>
+            </div>
+            <Button variant="outline" size="small" onClick={() => copyText("curl -X POST https://api.numora.com/v1/messages -H 'Authorization: Bearer SUA_CHAVE' -H 'Content-Type: application/json' -d '{\"to\":\"+5511999999999\",\"message\":\"Olá!\"}'", "Exemplo copiado")}>
+              <Copy size={14} /> Copiar exemplo
+            </Button>
+          </div>
+          <pre className="code-block">{"# Exemplo ilustrativo. A API ainda não está publicada.\ncurl -X POST https://api.numora.com/v1/messages\n  -H 'Authorization: Bearer SUA_CHAVE'\n  -H 'Content-Type: application/json'\n  -d '{\"to\":\"+5511999999999\",\"message\":\"Olá!\"}'"}</pre>
+        </section>
       </>
     );
   }
